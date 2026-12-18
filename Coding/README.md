@@ -1,4 +1,4 @@
-# Coding/README.md
+# coding/README.md
 
 Folder ini berisi implementasi program Machine Learning.
 
