@@ -240,7 +240,7 @@ Machine-Learning-Kelompok-9/
 - [Laporan Refleksi Individu](./refleksi_individu/)
 - [Google Colab](https://colab.research.google.com/drive/1BDsYXuAw57QP2Ig8PTWCSNURpFAragiA)
 - [Dataset](https://www.kaggle.com/datasets/lainguyn123/student-performance-factors)
-- [Video Demo Final Project]((https://youtu.be/J9DNVjo6CW4))
+- [Video Demo Final Project](https://youtu.be/J9DNVjo6CW4)
 
 ## Kesimpulan
 
